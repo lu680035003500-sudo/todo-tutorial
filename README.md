@@ -2,6 +2,17 @@
 
 [Claude Code Playbook](https://docs.claude-hunt.com) 강의의 실습용 저장소입니다. Next.js 와 shadcn/ui 로 시작하는 작은 Todo 앱을 단계별로 발전시키며 Claude Code 사용법을 익힙니다.
 
+## 앱 소개
+
+브라우저 `localStorage`에 데이터를 저장하는 간단한 Todo 앱입니다.
+
+- 할 일 추가 / 수정 / 삭제 / 완료 토글
+- 상태별 필터링 (전체 / 진행 중 / 완료)
+- 카테고리별 필터링
+- 제목 검색
+- 생성일 등 기준 정렬
+- 라이트 / 다크 모드 전환 (`d` 키)
+
 ## 관련 링크
 
 - 강의 본문: https://docs.claude-hunt.com
